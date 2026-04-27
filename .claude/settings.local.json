@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(python -m venv .venv)",
+      "Bash(.venv/Scripts/python.exe -m pip install --upgrade pip --quiet)",
+      "Bash(.venv/Scripts/python.exe -m pip install -e \".[dev]\" --quiet)",
+      "Bash(.venv/Scripts/python.exe -m pytest)",
+      "Bash(.venv/Scripts/python.exe -m stocksync sync --dry-run --store all)",
+      "Bash(.venv/Scripts/python.exe -c ' *)",
+      "Bash(echo \"exit code: $?\")",
+      "Bash(npm run *)",
+      "Bash(.venv/Scripts/python.exe seed_demo.py)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/login)",
+      "Bash(curl -s -c /tmp/cook.txt -b /tmp/cook.txt -X POST -d \"password=demo&from=/\" -H \"Content-Type: application/x-www-form-urlencoded\" -L \"http://localhost:3000/login\" -o /tmp/loginresp.html -w \"HTTP=%{http_code}\\\\nFINAL=%{url_effective}\\\\n\")",
+      "Read(//tmp/**)",
+      "Bash(curl -s -o /dev/null -w \"GET /         → %{http_code} → %{redirect_url}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"GET /login    → %{http_code}\\\\n\" http://localhost:3000/login)",
+      "Bash(curl -s -o /dev/null -w \"GET /runs     → %{http_code} → %{redirect_url}\\\\n\" http://localhost:3000/runs)",
+      "Bash(curl -s -o /dev/null -w \"GET /removed  → %{http_code} → %{redirect_url}\\\\n\" http://localhost:3000/removed)",
+      "Bash(curl -s -o /dev/null -w \"GET /settings → %{http_code} → %{redirect_url}\\\\n\" http://localhost:3000/settings)",
+      "Bash(curl -s http://localhost:3000/login)",
+      "Bash(xargs -I% echo \"% bytes total\")"
+    ]
+  }
+}

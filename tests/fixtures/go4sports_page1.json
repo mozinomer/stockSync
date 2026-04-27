@@ -1,0 +1,1518 @@
+{
+  "products": [
+    {
+      "id": 2653363929169,
+      "title": "00 TESTER PRODUCT",
+      "handle": "00tester-product",
+      "body_html": "",
+      "published_at": "2022-11-22T13:31:35+11:00",
+      "created_at": "2019-02-19T16:10:06+11:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "Go 4 Sports Distribution Australia",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 44539639791908,
+          "title": "0",
+          "option1": "0",
+          "option2": null,
+          "option3": null,
+          "sku": "66b04a6d21cc0",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "10.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 2653363929169,
+          "created_at": "2023-02-07T13:24:23+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 44539639824676,
+          "title": "8",
+          "option1": "8",
+          "option2": null,
+          "option3": null,
+          "sku": "66b04a6db79c6",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "10.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 2653363929169,
+          "created_at": "2023-02-07T13:24:23+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "0",
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9975479009572,
+      "title": "187 Arsenal Duffel Bag",
+      "handle": "187-arsenal-duffel-bag",
+      "body_html": "<h6><b>Product Code: 187DBAR100</b></h6>\n<p> </p>\n<h1 class=\"product-title\"></h1>\n<h1 class=\"product-title\"><span>Arsenal Duffel Bag</span></h1>\n<p> </p>\n<p><strong>Haul your full arsenal of skateboards and gear with this oversized duffel bag. Purpose-built to withstand the all the abuse of daily sessions and long-distance travel. Two mesh ventilation panels allow your stuff to air out. Includes rugged shoulder strap and carry<span> </span></strong><strong>handles. Strap your skateboard to the bottom to wheel it around when it’s really loaded up.</strong></p>\n<p><strong>FEATURES<br></strong>- Super Durable 900D Nylon with Extra Thick PP Webbing and Double Stitched Construction.<br>- Additional Exterior and Interior Stash Pockets to separate small valuables from your skate gear.<br>- YKK Zippers throughout<br>- Length 35\" (89cm) x Width 11.5\" (29cm) x Height 11.5\" (29cm) - 75L Volume</p>",
+      "published_at": "2025-01-14T08:26:43+11:00",
+      "created_at": "2025-01-14T08:24:12+11:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "187 Killer Pads",
+      "product_type": "Bag",
+      "tags": [
+        "New Arrivals"
+      ],
+      "variants": [
+        {
+          "id": 50272597475620,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "187DBAR100",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "89.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9975479009572,
+          "created_at": "2025-01-14T08:24:12+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 51057081516324,
+          "created_at": "2025-01-14T08:25:21+11:00",
+          "position": 1,
+          "updated_at": "2025-01-14T08:25:22+11:00",
+          "product_id": 9975479009572,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187-ArsenalDuffel-Black-ProductImage-001_1024x1024_f77e7fcb-ff79-43d7-99d5-4da8ff15ef66.jpg?v=1736803522",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 51057090527524,
+          "created_at": "2025-01-14T08:25:53+11:00",
+          "position": 2,
+          "updated_at": "2025-01-14T08:26:14+11:00",
+          "product_id": 9975479009572,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187-Arsenal_Duffel_Bag-lifestyle-photo-luke_khaler-trevor_farrow-2-2024_1024x1024_76299829-cb76-412f-b7ae-aeca112d4d83.jpg?v=1736803574",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 51057084072228,
+          "created_at": "2025-01-14T08:25:29+11:00",
+          "position": 3,
+          "updated_at": "2025-01-14T08:26:14+11:00",
+          "product_id": 9975479009572,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187-ArsenalDuffel-Black-ProductImage-002_1024x1024_cb64370c-e19c-452a-9b96-c3929ae0dad5.jpg?v=1736803574",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 51057086136612,
+          "created_at": "2025-01-14T08:25:37+11:00",
+          "position": 4,
+          "updated_at": "2025-01-14T08:26:14+11:00",
+          "product_id": 9975479009572,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187-ArsenalDuffel-Black-ProductImage-003_1024x1024_3abccfb4-5222-4705-8a6c-95ea7495aa5c.jpg?v=1736803574",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 51057088659748,
+          "created_at": "2025-01-14T08:25:45+11:00",
+          "position": 5,
+          "updated_at": "2025-01-14T08:26:14+11:00",
+          "product_id": 9975479009572,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187-Arsenal_Duffel_Bag-lifestyle_photo-trevor_farrow-4-2024_1024x1024_999a3779-4fa0-48c8-a6a5-7a43ba2ecb17.jpg?v=1736803574",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 51057093935396,
+          "created_at": "2025-01-14T08:26:03+11:00",
+          "position": 6,
+          "updated_at": "2025-01-14T08:26:04+11:00",
+          "product_id": 9975479009572,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187-Arsenal_Duffel_Bag-product_photo-trevor_farrow-2024_1024x1024_5bfd820e-88d9-4632-b5a8-d6f4f92d261b.jpg?v=1736803564",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 405871165470,
+      "title": "187 Certified Helmet Black Matte",
+      "handle": "187-certified-helmet-black",
+      "body_html": "<h6>Product Code: 187HCYX202, 187HCSM202, 187HCLX202</h6>\n<p><strong><span>Price per unit (6 units per carton per size)</span></strong></p>\n<p>The <strong>187 Certified Helmet Black </strong>is the best of both worlds, complies with AS/NZS2063 (Australian/New Zealand Standards) also meeting U.S. Consumer Product Safety Commission standards while staying comfortable and stylish. This helmet is low profile and lightweight, with a rugged ABS shell, EPS liner, no-sweat air vents, multi-point strap adjustment and washable heat sealed comfort foam to keep things fresh. </p>\n<p>Features:</p>\n<ul>\n<li>Complies with AS/NZS 2063 - Bicycle Helmets</li>\n<li>\n<div><span>CPSC certified helmet</span></div>\n</li>\n<li>Low profile and lightweight</li>\n<li>Rugged ABS shell</li>\n<li>EPS liner</li>\n<li>No-sweat air vents</li>\n<li>Washable heat sealed comfort foam</li>\n<li>Multi-point strap adjustment</li>\n<li>No-pinch buckle</li>\n<li>Stainless rivets</li>\n</ul>\n<p><strong>Sizes:</strong></p>\n<ul>\n<li>\n<strong>Y/XS</strong>   18.8-21.25 in (48-54cm)</li>\n<li>\n<strong>S/M</strong>     21.5-22.75 in (55-58cm)</li>\n<li>\n<strong>L/XL   </strong> 23.25-24 in (59-61cm)</li>\n</ul>\n<p><img alt=\"\" src=\"//cdn.shopify.com/s/files/1/2202/4957/files/HelmetSizeChart_large.jpg?v=1538005702\"></p>\n<p><br></p>",
+      "published_at": "2022-02-15T13:34:43+11:00",
+      "created_at": "2017-12-12T15:58:18+11:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "187 Killer Pads",
+      "product_type": "Helmet",
+      "tags": [
+        "Brand: 187",
+        "Discounty - 20230705055508",
+        "Protective"
+      ],
+      "variants": [
+        {
+          "id": 5510357712926,
+          "title": "Youth/XS w Adjuster",
+          "option1": "Youth/XS w Adjuster",
+          "option2": null,
+          "option3": null,
+          "sku": "187HCYX202",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 1635567173662,
+            "product_id": 405871165470,
+            "position": 1,
+            "created_at": "2017-12-21T13:31:26+11:00",
+            "updated_at": "2017-12-21T13:31:26+11:00",
+            "alt": null,
+            "width": 500,
+            "height": 500,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/19896_large_8159baf7-dfdc-43da-8bd3-8dc91d595738.jpg?v=1513823486",
+            "variant_ids": [
+              5510357712926,
+              5510357745694,
+              5510357778462
+            ]
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 405871165470,
+          "created_at": "2017-12-12T15:58:18+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 5510357745694,
+          "title": "S/M",
+          "option1": "S/M",
+          "option2": null,
+          "option3": null,
+          "sku": "187HCSM203",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 1635567173662,
+            "product_id": 405871165470,
+            "position": 1,
+            "created_at": "2017-12-21T13:31:26+11:00",
+            "updated_at": "2017-12-21T13:31:26+11:00",
+            "alt": null,
+            "width": 500,
+            "height": 500,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/19896_large_8159baf7-dfdc-43da-8bd3-8dc91d595738.jpg?v=1513823486",
+            "variant_ids": [
+              5510357712926,
+              5510357745694,
+              5510357778462
+            ]
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 405871165470,
+          "created_at": "2017-12-12T15:58:18+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 5510357778462,
+          "title": "L/XL",
+          "option1": "L/XL",
+          "option2": null,
+          "option3": null,
+          "sku": "187HCLX203",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 1635567173662,
+            "product_id": 405871165470,
+            "position": 1,
+            "created_at": "2017-12-21T13:31:26+11:00",
+            "updated_at": "2017-12-21T13:31:26+11:00",
+            "alt": null,
+            "width": 500,
+            "height": 500,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/19896_large_8159baf7-dfdc-43da-8bd3-8dc91d595738.jpg?v=1513823486",
+            "variant_ids": [
+              5510357712926,
+              5510357745694,
+              5510357778462
+            ]
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 405871165470,
+          "created_at": "2017-12-12T15:58:18+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 1635567173662,
+          "created_at": "2017-12-21T13:31:26+11:00",
+          "position": 1,
+          "updated_at": "2017-12-21T13:31:26+11:00",
+          "product_id": 405871165470,
+          "variant_ids": [
+            5510357712926,
+            5510357745694,
+            5510357778462
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/19896_large_8159baf7-dfdc-43da-8bd3-8dc91d595738.jpg?v=1513823486",
+          "width": 500,
+          "height": 500
+        },
+        {
+          "id": 1635567239198,
+          "created_at": "2017-12-21T13:31:26+11:00",
+          "position": 2,
+          "updated_at": "2017-12-21T13:31:26+11:00",
+          "product_id": 405871165470,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/19897_large_4da780b6-a787-4115-a827-2b8a1b5c0505.jpg?v=1513823486",
+          "width": 374,
+          "height": 500
+        },
+        {
+          "id": 1635567403038,
+          "created_at": "2017-12-21T13:31:27+11:00",
+          "position": 3,
+          "updated_at": "2017-12-21T13:31:27+11:00",
+          "product_id": 405871165470,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/19899_large_0fa70043-d336-43ce-8d5d-f6cd7431ba1c.jpg?v=1513823487",
+          "width": 374,
+          "height": 500
+        },
+        {
+          "id": 1635567435806,
+          "created_at": "2017-12-21T13:31:27+11:00",
+          "position": 4,
+          "updated_at": "2017-12-21T13:31:27+11:00",
+          "product_id": 405871165470,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/19900_large_ebdca816-2eec-42bd-a631-6b4c4c83c67d.jpg?v=1513823487",
+          "width": 374,
+          "height": 500
+        },
+        {
+          "id": 1635567501342,
+          "created_at": "2017-12-21T13:31:28+11:00",
+          "position": 5,
+          "updated_at": "2017-12-21T13:31:28+11:00",
+          "product_id": 405871165470,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/19901_large_e40ae5d9-f07c-4e43-9097-dffc3f99f92d.jpg?v=1513823488",
+          "width": 374,
+          "height": 500
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Youth/XS w Adjuster",
+            "S/M",
+            "L/XL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 228023369758,
+      "title": "187 Combo Pack Black",
+      "handle": "187-combo-black",
+      "body_html": "<h6><span>Product Code: 187CPXS100, 187CPSM100, 187CPLX100</span></h6>\n<p><span><strong>Price per unit (6 units per carton per size)</strong></span></p>\n<p> </p>\n<p>Our Combo Pack is the industry best for safety and protection. Design and craftsmanship proven in our Pro Series is used to optimize the fit, comfort, and durability of this pack. 187 Killer Pads® is the brand trusted by the top skaters in the world.</p>\n<p> <strong>FEATURES </strong></p>\n<ul>\n<li>Elastic backs accommodate a wider size range!</li>\n<li>Contoured form-fitting design cradles knees and elbows</li>\n<li>Superior foam system absorbs hard impacts</li>\n<li>Streamline shape and design increases mobility</li>\n<li>Seamless interior finish provides ultimate comfort</li>\n<li>Ballistic nylon with industrial-weight stitching ensures durability</li>\n<li>Size specific caps create close contact with pad to minimize bulk</li>\n</ul>\n<p> </p>\n<p><strong>SIZE CHART</strong><br></p>\n<p><span style=\"text-decoration: underline;\">Knee Pad</span></p>\n<p>XS: <span>30.4cm - 35.5cm</span><br> S/M: <span>35.5cm - 40.6cm</span><br> L/XL: <span>40.6cm - 45.7cm</span></p>\n<p><span style=\"text-decoration: underline;\">Elbow Pad</span></p>\n<p>XS: <span>20.3cm - 22.8cm</span><br> S/M: <span>22.8cm - 26.7cm</span><br> L/XL: <span>26.7cm - 30.5cm</span></p>\n<p> </p>",
+      "published_at": "2020-11-08T05:13:17+11:00",
+      "created_at": "2017-10-20T11:58:24+11:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "187 Killer Pads",
+      "product_type": "Padding Combo",
+      "tags": [
+        "Brand: 187",
+        "Protective",
+        "Size: Adult"
+      ],
+      "variants": [
+        {
+          "id": 45931450269988,
+          "title": "XSMALL/SMALL",
+          "option1": "XSMALL/SMALL",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPXS100",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "69.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 228023369758,
+          "created_at": "2023-07-25T12:57:33+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 45931450302756,
+          "title": "SMALL/MEDIUM",
+          "option1": "SMALL/MEDIUM",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPSM100",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "69.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 228023369758,
+          "created_at": "2023-07-25T12:57:33+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 45931450335524,
+          "title": "LARGE/XLARGE",
+          "option1": "LARGE/XLARGE",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPLX100",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "69.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 228023369758,
+          "created_at": "2023-07-25T12:57:33+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 45836514197796,
+          "created_at": "2023-11-06T10:49:37+11:00",
+          "position": 1,
+          "updated_at": "2023-11-06T10:49:39+11:00",
+          "product_id": 228023369758,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187KillerPads-Carousel-Product-Images_ComboPack-Black-01-Hero_1024x1024_635674db-7790-4157-9740-3c2811586f46.jpg?v=1699228179",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 45836514754852,
+          "created_at": "2023-11-06T10:49:43+11:00",
+          "position": 2,
+          "updated_at": "2023-11-06T10:49:46+11:00",
+          "product_id": 228023369758,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187KillerPads-Carousel-Product-Images_ComboPack-Black-02-Knee_1024x1024_10de9b17-4f57-4df1-9432-7f5f645008b2.jpg?v=1699228186",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 45836515246372,
+          "created_at": "2023-11-06T10:49:52+11:00",
+          "position": 3,
+          "updated_at": "2023-11-06T10:49:54+11:00",
+          "product_id": 228023369758,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187KillerPads-Carousel-Product-Images_ComboPack-Black-03-Elbow_1024x1024_0b326b9f-cf2e-43b5-8894-c1507b71260b.jpg?v=1699228194",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 45836516819236,
+          "created_at": "2023-11-06T10:50:02+11:00",
+          "position": 4,
+          "updated_at": "2023-11-06T10:50:05+11:00",
+          "product_id": 228023369758,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187KillerPads-Carousel-Product-Images_ComboPack-Black-07-Sizing_1024x1024_3693f131-549f-47d0-90f0-ebc37c3a73dc.jpg?v=1699228205",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XSMALL/SMALL",
+            "SMALL/MEDIUM",
+            "LARGE/XLARGE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 228023664670,
+      "title": "187 Combo Pack Camo",
+      "handle": "187-combo-camo",
+      "body_html": "<h6><span>Product Code: 187CPXS902, 187CPSM902, 187CPLX902</span></h6>\n<p><span><strong>Price per unit (6 units per carton per size)</strong></span></p>\n<p> </p>\n<p>Our Combo Pack is the industry best for safety and protection. Design and craftsmanship proven in our Pro Series is used to optimize the fit, comfort, and durability of this pack. 187 Killer Pads® is the brand trusted by the top skaters in the world.</p>\n<p> <strong>FEATURES </strong></p>\n<ul>\n<li>Elastic backs accommodate a wider size range!</li>\n<li>Contoured form-fitting design cradles knees and elbows</li>\n<li>Superior foam system absorbs hard impacts</li>\n<li>Streamline shape and design increases mobility</li>\n<li>Seamless interior finish provides ultimate comfort</li>\n<li>Ballistic nylon with industrial-weight stitching ensures durability</li>\n<li>Size specific caps create close contact with pad to minimize bulk</li>\n</ul>\n<p> </p>\n<p><iframe title=\"187 Killer Pads - Knee Pad Fitting Instructional Video\" src=\"https://www.youtube.com/embed/wq9epyj3hoA\" height=\"980\" width=\"1782\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" frameborder=\"0\"></iframe><br></p>",
+      "published_at": "2020-11-08T05:13:19+11:00",
+      "created_at": "2017-10-20T11:58:25+11:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "187 Killer Pads",
+      "product_type": "Padding Combo",
+      "tags": [
+        "Brand: 187",
+        "Protective",
+        "Size: Adult"
+      ],
+      "variants": [
+        {
+          "id": 3310072561694,
+          "title": "XSMALL",
+          "option1": "XSMALL",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPXS902",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 40018424856868,
+            "product_id": 228023664670,
+            "position": 1,
+            "created_at": "2022-12-05T15:59:36+11:00",
+            "updated_at": "2022-12-05T15:59:37+11:00",
+            "alt": null,
+            "width": 1024,
+            "height": 1024,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Camo-01-Hero_1024x1024_f82d463e-e2ac-4905-94e7-c7d052149046.webp?v=1670216377",
+            "variant_ids": [
+              3310072561694,
+              3310072692766,
+              3310072758302
+            ]
+          },
+          "available": true,
+          "price": "69.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 228023664670,
+          "created_at": "2017-10-20T11:58:25+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 3310072692766,
+          "title": "SMALL/MEDIUM",
+          "option1": "SMALL/MEDIUM",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPSM902",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 40018424856868,
+            "product_id": 228023664670,
+            "position": 1,
+            "created_at": "2022-12-05T15:59:36+11:00",
+            "updated_at": "2022-12-05T15:59:37+11:00",
+            "alt": null,
+            "width": 1024,
+            "height": 1024,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Camo-01-Hero_1024x1024_f82d463e-e2ac-4905-94e7-c7d052149046.webp?v=1670216377",
+            "variant_ids": [
+              3310072561694,
+              3310072692766,
+              3310072758302
+            ]
+          },
+          "available": true,
+          "price": "69.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 228023664670,
+          "created_at": "2017-10-20T11:58:25+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 3310072758302,
+          "title": "LARGE/XLARGE",
+          "option1": "LARGE/XLARGE",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPLX902",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 40018424856868,
+            "product_id": 228023664670,
+            "position": 1,
+            "created_at": "2022-12-05T15:59:36+11:00",
+            "updated_at": "2022-12-05T15:59:37+11:00",
+            "alt": null,
+            "width": 1024,
+            "height": 1024,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Camo-01-Hero_1024x1024_f82d463e-e2ac-4905-94e7-c7d052149046.webp?v=1670216377",
+            "variant_ids": [
+              3310072561694,
+              3310072692766,
+              3310072758302
+            ]
+          },
+          "available": true,
+          "price": "69.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 228023664670,
+          "created_at": "2017-10-20T11:58:25+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 40018424856868,
+          "created_at": "2022-12-05T15:59:36+11:00",
+          "position": 1,
+          "updated_at": "2022-12-05T15:59:37+11:00",
+          "product_id": 228023664670,
+          "variant_ids": [
+            3310072561694,
+            3310072692766,
+            3310072758302
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Camo-01-Hero_1024x1024_f82d463e-e2ac-4905-94e7-c7d052149046.webp?v=1670216377",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40018427117860,
+          "created_at": "2022-12-05T16:00:09+11:00",
+          "position": 2,
+          "updated_at": "2022-12-05T16:00:11+11:00",
+          "product_id": 228023664670,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Camo-04-Lifestyle_1024x1024_d06ac88a-aab6-4cc1-af7d-0b3d4d11ad02.webp?v=1670216411",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40018425479460,
+          "created_at": "2022-12-05T15:59:49+11:00",
+          "position": 3,
+          "updated_at": "2022-12-05T16:00:11+11:00",
+          "product_id": 228023664670,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Camo-02-Knee_1024x1024_8391e7a9-a54d-4e78-a4d5-567b0701d73a.webp?v=1670216411",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40018426396964,
+          "created_at": "2022-12-05T15:59:59+11:00",
+          "position": 4,
+          "updated_at": "2022-12-05T16:00:11+11:00",
+          "product_id": 228023664670,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Camo-03-Elbow_1024x1024_501f100e-2e9a-4f30-b699-22f9d24dd630.webp?v=1670216411",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40018428592420,
+          "created_at": "2022-12-05T16:00:23+11:00",
+          "position": 5,
+          "updated_at": "2022-12-05T16:00:25+11:00",
+          "product_id": 228023664670,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Black-07-Sizing_1024x1024_25af2b77-4970-49a4-b6b2-305595848b67.webp?v=1670216425",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XSMALL",
+            "SMALL/MEDIUM",
+            "LARGE/XLARGE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7000624300113,
+      "title": "187 Combo Pack Comic",
+      "handle": "187-combo-pack-comic",
+      "body_html": "<h6><span>Product Code: 187CPXS880, 187CPSM880, 187CPLX880</span></h6>\n<p><span><strong>Price per unit (6 units per carton per size)</strong></span></p>\n<p> </p>\n<div class=\"container\">\n<div class=\"halo-product-content\">\n<div class=\"row pro-page\">\n<div class=\"shopify-section col-12 col-xl-9 col-main\" id=\"shopify-section-product-template-default\">\n<div data-collections-related=\"/collections/?view=related\" data-enable-history-state=\"true\" id=\"ProductSection-product-template-default\" data-section-type=\"product\" data-section-id=\"product-template-default\">\n<div class=\"product product-default\">\n<div class=\"row product_top horizontal-tabs\">\n<div class=\"col-md-5 product-shop\">\n<div class=\"color_bg\">\n<div class=\"product-description\">\n<h3><b>COMIC &amp; OTHER COLORS AVAILABLE IN:</b></h3>\n<h3><b>KIDS SIX PACK </b></h3>\n<h3><b>BACKPACK</b></h3>\n<p><b>Our Combo Pack is the industry best for safety and protection. Design and craftsmanship proven in our Pro Series is used to optimize the fit, comfort, and durability of this pack. 187 Killer Pads® is the brand trusted by the top skaters in the world.</b><br></p>\n<p><b><br></b><b>FEATURES</b><br>- Elastic backs accommodate a wider size range!<br>- Contoured form-fitting design cradles knees and elbows<br>- Superior foam system absorbs hard impacts<br>- Streamline shape and design increases mobility<br>- Seamless interior finish provides ultimate comfort<br>- Ballistic nylon with industrial-weight stitching ensures durability<br>- Size specific caps create close contact with pad to minimize bulk</p>\n</div>\n<div class=\"a-tabs\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-12\">\n<div class=\"a-tabs-nav\">\n<ul></ul>\n<br>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"home-custom-block\">\n<div class=\"gallery_lookbook-box\">\n<div class=\"row\">\n<iframe title=\"187 Killer Pads - Knee Pad Fitting Instructional Video\" src=\"https://www.youtube.com/embed/wq9epyj3hoA\" height=\"980\" width=\"1782\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" frameborder=\"0\"></iframe><br>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<p> </p>",
+      "published_at": "2022-11-03T14:03:17+11:00",
+      "created_at": "2022-09-20T09:52:16+10:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "187 Killer Pads",
+      "product_type": "Padding Combo",
+      "tags": [
+        "Brand: 187",
+        "Protective",
+        "Size: Adult"
+      ],
+      "variants": [
+        {
+          "id": 40157743186001,
+          "title": "XSMALL",
+          "option1": "XSMALL",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPXS880",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 30976663846993,
+            "product_id": 7000624300113,
+            "position": 1,
+            "created_at": "2022-09-20T09:53:46+10:00",
+            "updated_at": "2022-09-20T09:56:06+10:00",
+            "alt": null,
+            "width": 1024,
+            "height": 1024,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Comic-01-Hero_1024x1024_c9eb5129-93c3-40e1-9b06-df3e1169f9ed.webp?v=1663631766",
+            "variant_ids": [
+              40157743186001,
+              40157743218769,
+              40157743251537
+            ]
+          },
+          "available": true,
+          "price": "65.00",
+          "grams": 0,
+          "compare_at_price": "79.95",
+          "position": 1,
+          "product_id": 7000624300113,
+          "created_at": "2022-09-20T09:52:16+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 40157743218769,
+          "title": "SMALL/MEDIUM",
+          "option1": "SMALL/MEDIUM",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPSM880",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 30976663846993,
+            "product_id": 7000624300113,
+            "position": 1,
+            "created_at": "2022-09-20T09:53:46+10:00",
+            "updated_at": "2022-09-20T09:56:06+10:00",
+            "alt": null,
+            "width": 1024,
+            "height": 1024,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Comic-01-Hero_1024x1024_c9eb5129-93c3-40e1-9b06-df3e1169f9ed.webp?v=1663631766",
+            "variant_ids": [
+              40157743186001,
+              40157743218769,
+              40157743251537
+            ]
+          },
+          "available": true,
+          "price": "65.00",
+          "grams": 0,
+          "compare_at_price": "79.95",
+          "position": 2,
+          "product_id": 7000624300113,
+          "created_at": "2022-09-20T09:52:16+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 40157743251537,
+          "title": "LARGE/XLARGE",
+          "option1": "LARGE/XLARGE",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPLX880",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 30976663846993,
+            "product_id": 7000624300113,
+            "position": 1,
+            "created_at": "2022-09-20T09:53:46+10:00",
+            "updated_at": "2022-09-20T09:56:06+10:00",
+            "alt": null,
+            "width": 1024,
+            "height": 1024,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Comic-01-Hero_1024x1024_c9eb5129-93c3-40e1-9b06-df3e1169f9ed.webp?v=1663631766",
+            "variant_ids": [
+              40157743186001,
+              40157743218769,
+              40157743251537
+            ]
+          },
+          "available": true,
+          "price": "65.00",
+          "grams": 0,
+          "compare_at_price": "79.95",
+          "position": 3,
+          "product_id": 7000624300113,
+          "created_at": "2022-09-20T09:52:16+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 30976663846993,
+          "created_at": "2022-09-20T09:53:46+10:00",
+          "position": 1,
+          "updated_at": "2022-09-20T09:56:06+10:00",
+          "product_id": 7000624300113,
+          "variant_ids": [
+            40157743186001,
+            40157743218769,
+            40157743251537
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Comic-01-Hero_1024x1024_c9eb5129-93c3-40e1-9b06-df3e1169f9ed.webp?v=1663631766",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 30976663552081,
+          "created_at": "2022-09-20T09:53:46+10:00",
+          "position": 2,
+          "updated_at": "2022-12-06T09:44:35+11:00",
+          "product_id": 7000624300113,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/ComboComic-4_1024x1024_d81a527f-81ed-4563-91d2-4d64b99c2db2.webp?v=1670280275",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 30976663814225,
+          "created_at": "2022-09-20T09:53:46+10:00",
+          "position": 3,
+          "updated_at": "2022-12-06T09:44:35+11:00",
+          "product_id": 7000624300113,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Comic-02-Knee_1024x1024_e695f5dc-ce3b-450b-af18-2f7aec438dda.webp?v=1670280275",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 30976663519313,
+          "created_at": "2022-09-20T09:53:46+10:00",
+          "position": 4,
+          "updated_at": "2022-12-06T09:44:35+11:00",
+          "product_id": 7000624300113,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Comic-03-Elbow_1024x1024_9ca84deb-6e49-487d-97c7-bfc7cfebe676.webp?v=1670280275",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 30976663715921,
+          "created_at": "2022-09-20T09:53:46+10:00",
+          "position": 5,
+          "updated_at": "2022-12-06T09:44:35+11:00",
+          "product_id": 7000624300113,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/ComboComic-1_1024x1024_5e8b42c6-e046-4030-bab0-a93eafa7c6eb.webp?v=1670280275",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 30976663748689,
+          "created_at": "2022-09-20T09:53:46+10:00",
+          "position": 6,
+          "updated_at": "2022-12-06T09:44:35+11:00",
+          "product_id": 7000624300113,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/ComboComic-2_1024x1024_0127bc24-0e17-4e21-b36e-3fc1eecb132b.webp?v=1670280275",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 30976663683153,
+          "created_at": "2022-09-20T09:53:46+10:00",
+          "position": 7,
+          "updated_at": "2022-12-06T09:44:35+11:00",
+          "product_id": 7000624300113,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/ComboComic-3_1024x1024_86ba5954-ddae-4754-839a-567b4fbc659a.webp?v=1670280275",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 30976663617617,
+          "created_at": "2022-09-20T09:53:46+10:00",
+          "position": 8,
+          "updated_at": "2022-09-20T09:56:06+10:00",
+          "product_id": 7000624300113,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Black-07-Sizing_1024x1024_12d25516-6c47-4ed8-8fdf-2872c1e900a5.webp?v=1663631766",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XSMALL",
+            "SMALL/MEDIUM",
+            "LARGE/XLARGE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6930837373009,
+      "title": "187 Combo Pack Grey Red",
+      "handle": "on-sale-w-s-was-69-95-now-62-95-187-combo-pack-grey-red",
+      "body_html": "<h6><span>Product Code: 187CPXS113, 187CPSM113, 187CPLX113</span></h6>\n<p><span><strong>Price per unit (6 units per carton per size)</strong></span></p>\n<p> </p>\n<p>Our Combo Pack is the industry best for safety and protection. Design and craftsmanship proven in our Pro Series is used to optimize the fit, comfort, and durability of this pack. 187 Killer Pads® is the brand trusted by the top skaters in the world.</p>\n<p> <strong>FEATURES </strong></p>\n<ul>\n<li>Elastic backs accommodate a wider size range!</li>\n<li>Contoured form-fitting design cradles knees and elbows</li>\n<li>Superior foam system absorbs hard impacts</li>\n<li>Streamline shape and design increases mobility</li>\n<li>Seamless interior finish provides ultimate comfort</li>\n<li>Ballistic nylon with industrial-weight stitching ensures durability</li>\n<li>Size specific caps create close contact with pad to minimize bulk</li>\n</ul>\n<p> </p>\n<p><strong>SIZE CHART</strong><br></p>\n<p><span style=\"text-decoration: underline;\">Knee Pad</span></p>\n<p>XS: <span>30.4cm - 35.5cm</span><br>S/M: <span>35.5cm - 40.6cm</span><br>L/XL: <span>40.6cm - 45.7cm</span></p>\n<p><span style=\"text-decoration: underline;\">Elbow Pad</span></p>\n<p>XS: <span>20.3cm - 22.8cm</span><br>S/M: <span>22.8cm - 26.7cm</span><br>L/XL: <span>26.7cm - 30.5cm</span></p>",
+      "published_at": "2022-07-06T14:26:40+10:00",
+      "created_at": "2022-07-06T14:26:40+10:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "187 Killer Pads",
+      "product_type": "Padding Combo",
+      "tags": [
+        "ON SALE"
+      ],
+      "variants": [
+        {
+          "id": 39999853527121,
+          "title": "XSMALL",
+          "option1": "XSMALL",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPXS113",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 30544082272337,
+            "product_id": 6930837373009,
+            "position": 1,
+            "created_at": "2022-07-06T14:26:42+10:00",
+            "updated_at": "2022-07-06T14:26:42+10:00",
+            "alt": null,
+            "width": 666,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/CPSM113_90a68375-c116-41d7-abd9-27cecba6b30e.jpg?v=1657081602",
+            "variant_ids": [
+              39999853527121,
+              39999853592657
+            ]
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 0,
+          "compare_at_price": "69.95",
+          "position": 1,
+          "product_id": 6930837373009,
+          "created_at": "2022-07-06T14:26:40+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 39999853592657,
+          "title": "LARGE/XLARGE",
+          "option1": "LARGE/XLARGE",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPLX113",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 30544082272337,
+            "product_id": 6930837373009,
+            "position": 1,
+            "created_at": "2022-07-06T14:26:42+10:00",
+            "updated_at": "2022-07-06T14:26:42+10:00",
+            "alt": null,
+            "width": 666,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/CPSM113_90a68375-c116-41d7-abd9-27cecba6b30e.jpg?v=1657081602",
+            "variant_ids": [
+              39999853527121,
+              39999853592657
+            ]
+          },
+          "available": false,
+          "price": "49.95",
+          "grams": 0,
+          "compare_at_price": "69.95",
+          "position": 2,
+          "product_id": 6930837373009,
+          "created_at": "2022-07-06T14:26:40+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 30544082272337,
+          "created_at": "2022-07-06T14:26:42+10:00",
+          "position": 1,
+          "updated_at": "2022-07-06T14:26:42+10:00",
+          "product_id": 6930837373009,
+          "variant_ids": [
+            39999853527121,
+            39999853592657
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/CPSM113_90a68375-c116-41d7-abd9-27cecba6b30e.jpg?v=1657081602",
+          "width": 666,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XSMALL",
+            "LARGE/XLARGE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6593665237073,
+      "title": "187 Combo Pack Grey White",
+      "handle": "copy-of-187-combo-pack-grey-white",
+      "body_html": "<h6><span>Product Code: 187CPXS107, 187CPSM107, 187CPLX107</span></h6>\n<p><span><strong>Price per unit (6 units per carton per size)</strong></span></p>\n<p>Our Combo Pack is the industry best for safety and protection. Design and craftsmanship proven in our Pro Series is used to optimize the fit, comfort, and durability of this pack. 187 Killer Pads® is the brand trusted by the top skaters in the world.</p>\n<p> <strong>FEATURES </strong></p>\n<ul>\n<li>Elastic backs accommodate a wider size range!</li>\n<li>Contoured form-fitting design cradles knees and elbows</li>\n<li>Superior foam system absorbs hard impacts</li>\n<li>Streamline shape and design increases mobility</li>\n<li>Seamless interior finish provides ultimate comfort</li>\n<li>Ballistic nylon with industrial-weight stitching ensures durability</li>\n<li>Size specific caps create close contact with pad to minimize bulk</li>\n</ul>\n<p><span><strong>PRO TIP:</strong> If your measurements are in-between the sizes shown or you’re simply in doubt, we strongly recommend sizing up to the larger size. We have found over the years that customers do better when they choose the larger size.</span></p>\n<p> </p>\n<iframe title=\"187 Killer Pads - Knee Pad Fitting Instructional Video\" src=\"https://www.youtube.com/embed/wq9epyj3hoA\" height=\"980\" width=\"1782\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" frameborder=\"0\"></iframe>\n<p> </p>",
+      "published_at": "2021-06-28T11:20:00+10:00",
+      "created_at": "2021-06-28T11:20:00+10:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "187 Killer Pads",
+      "product_type": "Padding Combo",
+      "tags": [
+        "Brand: 187",
+        "Protective",
+        "Size: Adult"
+      ],
+      "variants": [
+        {
+          "id": 39410877595729,
+          "title": "XSMALL",
+          "option1": "XSMALL",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPXS107",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 40022909976868,
+            "product_id": 6593665237073,
+            "position": 1,
+            "created_at": "2022-12-06T09:42:02+11:00",
+            "updated_at": "2022-12-06T09:42:03+11:00",
+            "alt": null,
+            "width": 1024,
+            "height": 1024,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Grey-01-Hero_1024x1024_921d6e75-9994-4b68-9ffe-3ede2c81d660.webp?v=1670280123",
+            "variant_ids": [
+              39410877595729,
+              39410877661265
+            ]
+          },
+          "available": true,
+          "price": "69.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 6593665237073,
+          "created_at": "2021-06-28T11:20:01+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 39410877661265,
+          "title": "LARGE/XLARGE",
+          "option1": "LARGE/XLARGE",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPLX107",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 40022909976868,
+            "product_id": 6593665237073,
+            "position": 1,
+            "created_at": "2022-12-06T09:42:02+11:00",
+            "updated_at": "2022-12-06T09:42:03+11:00",
+            "alt": null,
+            "width": 1024,
+            "height": 1024,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Grey-01-Hero_1024x1024_921d6e75-9994-4b68-9ffe-3ede2c81d660.webp?v=1670280123",
+            "variant_ids": [
+              39410877595729,
+              39410877661265
+            ]
+          },
+          "available": true,
+          "price": "69.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 6593665237073,
+          "created_at": "2021-06-28T11:20:01+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 40022909976868,
+          "created_at": "2022-12-06T09:42:02+11:00",
+          "position": 1,
+          "updated_at": "2022-12-06T09:42:03+11:00",
+          "product_id": 6593665237073,
+          "variant_ids": [
+            39410877595729,
+            39410877661265
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Grey-01-Hero_1024x1024_921d6e75-9994-4b68-9ffe-3ede2c81d660.webp?v=1670280123",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40022912008484,
+          "created_at": "2022-12-06T09:42:45+11:00",
+          "position": 2,
+          "updated_at": "2022-12-06T09:42:47+11:00",
+          "product_id": 6593665237073,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Camo-04-Lifestyle_1024x1024_0c47be2b-4f2a-44e2-bad6-36e717c7bae1.webp?v=1670280167",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40022910435620,
+          "created_at": "2022-12-06T09:42:12+11:00",
+          "position": 3,
+          "updated_at": "2022-12-06T09:42:47+11:00",
+          "product_id": 6593665237073,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Grey-02-Knee_1024x1024_e6c00553-a75e-464d-a7da-81e651240882.webp?v=1670280167",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40022910894372,
+          "created_at": "2022-12-06T09:42:20+11:00",
+          "position": 4,
+          "updated_at": "2022-12-06T09:42:47+11:00",
+          "product_id": 6593665237073,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Grey-03-Elbow_1024x1024_e224d82f-44cb-4fa6-9e6f-9cc962af32bc.webp?v=1670280167",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40022913286436,
+          "created_at": "2022-12-06T09:42:56+11:00",
+          "position": 5,
+          "updated_at": "2022-12-06T09:42:58+11:00",
+          "product_id": 6593665237073,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Black-07-Sizing_1024x1024_ae9a5079-0655-43a3-82a3-d8e4aa6fcfea.webp?v=1670280178",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XSMALL",
+            "LARGE/XLARGE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8749692780836,
+      "title": "187 Combo Pack INDEPENDENT",
+      "handle": "copy-of-187-combo-pack-independent",
+      "body_html": "<h6>Product Code: 187CPXS206, 187CPSM206, 187CPLX206</h6>\n<p> </p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" height=\"315\" width=\"555\" src=\"https://cdn.shopify.com/s/files/1/2202/4957/files/pads_480x480.png?v=1695255290\" alt=\"\"></p>\n<p> </p>\n<p data-mce-fragment=\"1\"> </p>\n<h2 style=\"text-align: center;\" data-mce-fragment=\"1\"><strong></strong></h2>\n<h2 style=\"text-align: center;\" data-mce-fragment=\"1\"><strong>187 KILLER PADS x INDEPENDENT <span style=\"color: #d91a1a;\">EXCLUSIVE</span> NEW COLLAB!</strong></h2>\n<p> </p>\n<p><strong>Gear up with the BEST! Our special edition collab with Independent Trucks comes in our Combo Packs featuring classic Independent iconography on the industry-leading protective gear.</strong></p>\n<p> </p>\n<p> </p>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: center;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/2202/4957/files/c15a331f-eafd-4d57-b9bd-553358d03cda_480x480.png?v=1695257488\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\">187 Killer Pads are the industry leader for safety and protection. The design and craftsmanship proven in our Pro Series is used to optimize the fit, comfort and durability of our Combo Pack Pad Sets - which we're proud to offer in an all-new Independent x 187 Killer Pads collaboration colourway!</div>\n<p> </p>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<div style=\"text-align: left;\"></div>\n<h2 style=\"text-align: left;\"><strong></strong></h2>\n<h2 style=\"text-align: left;\"><strong></strong></h2>\n<h2 style=\"text-align: left;\"><strong>FEATURES</strong></h2>\n<ul>\n<li>Contoured form-fitting design cradles knee</li>\n<li>Superior foam system absorbs hard impacts</li>\n<li>Streamlined shape and design increases mobility</li>\n<li>Seamless interior finish provides ultimate comfort</li>\n<li>Ballistic fabric with industrial-weight stitching ensures durability</li>\n</ul>\n<p> </p>\n<p> </p>\n<p><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/2202/4957/files/ff329c1b-9082-422c-a3f8-b8e08d36e222_480x480.png?v=1695257677\" style=\"display: block; margin-left: auto; margin-right: auto;\" width=\"468\" height=\"615\"></p>\n<p> </p>\n<p> </p>\n<h1 data-mce-fragment=\"1\"></h1>",
+      "published_at": "2023-11-01T11:28:51+11:00",
+      "created_at": "2023-09-21T10:56:02+10:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "187 Killer Pads",
+      "product_type": "Padding Combo",
+      "tags": [
+        "Brand: 187",
+        "New Arrivals",
+        "Protective"
+      ],
+      "variants": [
+        {
+          "id": 47091698630948,
+          "title": "XS",
+          "option1": "XS",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPXS206",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 44879346729252,
+            "product_id": 8749692780836,
+            "position": 1,
+            "created_at": "2023-09-21T11:00:22+10:00",
+            "updated_at": "2023-09-21T11:00:26+10:00",
+            "alt": null,
+            "width": 589,
+            "height": 775,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/ff329c1b-9082-422c-a3f8-b8e08d36e222_93b807ae-0a75-4dec-8edd-ce6d8fbabe1b.png?v=1695258026",
+            "variant_ids": [
+              47091698630948,
+              47091698663716,
+              47091698696484
+            ]
+          },
+          "available": true,
+          "price": "79.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 8749692780836,
+          "created_at": "2023-09-21T11:01:27+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 47091698663716,
+          "title": "S/M",
+          "option1": "S/M",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPSM206",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 44879346729252,
+            "product_id": 8749692780836,
+            "position": 1,
+            "created_at": "2023-09-21T11:00:22+10:00",
+            "updated_at": "2023-09-21T11:00:26+10:00",
+            "alt": null,
+            "width": 589,
+            "height": 775,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/ff329c1b-9082-422c-a3f8-b8e08d36e222_93b807ae-0a75-4dec-8edd-ce6d8fbabe1b.png?v=1695258026",
+            "variant_ids": [
+              47091698630948,
+              47091698663716,
+              47091698696484
+            ]
+          },
+          "available": true,
+          "price": "79.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 8749692780836,
+          "created_at": "2023-09-21T11:01:27+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 47091698696484,
+          "title": "L/XL",
+          "option1": "L/XL",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPLX206",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 44879346729252,
+            "product_id": 8749692780836,
+            "position": 1,
+            "created_at": "2023-09-21T11:00:22+10:00",
+            "updated_at": "2023-09-21T11:00:26+10:00",
+            "alt": null,
+            "width": 589,
+            "height": 775,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/ff329c1b-9082-422c-a3f8-b8e08d36e222_93b807ae-0a75-4dec-8edd-ce6d8fbabe1b.png?v=1695258026",
+            "variant_ids": [
+              47091698630948,
+              47091698663716,
+              47091698696484
+            ]
+          },
+          "available": true,
+          "price": "79.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 8749692780836,
+          "created_at": "2023-09-21T11:01:27+10:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44879346729252,
+          "created_at": "2023-09-21T11:00:22+10:00",
+          "position": 1,
+          "updated_at": "2023-09-21T11:00:26+10:00",
+          "product_id": 8749692780836,
+          "variant_ids": [
+            47091698630948,
+            47091698663716,
+            47091698696484
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/ff329c1b-9082-422c-a3f8-b8e08d36e222_93b807ae-0a75-4dec-8edd-ce6d8fbabe1b.png?v=1695258026",
+          "width": 589,
+          "height": 775
+        },
+        {
+          "id": 44879294759204,
+          "created_at": "2023-09-21T10:57:50+10:00",
+          "position": 2,
+          "updated_at": "2023-09-21T11:00:26+10:00",
+          "product_id": 8749692780836,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/1K2xrEDD_d599dfbd-7d8c-44b7-8255-c923d7068c91.png?v=1695258026",
+          "width": 1427,
+          "height": 1069
+        },
+        {
+          "id": 44879296004388,
+          "created_at": "2023-09-21T10:57:59+10:00",
+          "position": 3,
+          "updated_at": "2023-09-21T11:00:26+10:00",
+          "product_id": 8749692780836,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/LqoKxrpQ_f0f2eb54-3da8-401c-b6c8-f81778eb76e5.png?v=1695258026",
+          "width": 1035,
+          "height": 927
+        },
+        {
+          "id": 44879321792804,
+          "created_at": "2023-09-21T10:59:03+10:00",
+          "position": 4,
+          "updated_at": "2023-09-21T11:00:26+10:00",
+          "product_id": 8749692780836,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/files/187KillerPads-Carousel-Product-Images_6Pack-Hibiscus-07-Sizing_1024x1024_62958552-ca80-429d-9577-c556d0612ac6.webp?v=1695258026",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XS",
+            "S/M",
+            "L/XL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 228023402526,
+      "title": "187 Combo Pack Red",
+      "handle": "187-combo-red",
+      "body_html": "<h6><span>Product Code: 187CPXS110, 187CPSM110, 187CPLX110</span></h6>\n<p><span><strong>Price per unit (6 units per carton per size)</strong></span></p>\n<p>Our Combo Pack is the industry best for safety and protection. Design and craftsmanship proven in our Pro Series is used to optimize the fit, comfort, and durability of this pack. 187 Killer Pads® is the brand trusted by the top skaters in the world.</p>\n<p> <strong>FEATURES </strong></p>\n<ul>\n<li>Elastic backs accommodate a wider size range!</li>\n<li>Contoured form-fitting design cradles knees and elbows</li>\n<li>Superior foam system absorbs hard impacts</li>\n<li>Streamline shape and design increases mobility</li>\n<li>Seamless interior finish provides ultimate comfort</li>\n<li>Ballistic nylon with industrial-weight stitching ensures durability</li>\n<li>Size specific caps create close contact with pad to minimize bulk</li>\n</ul>\n<p><strong>To ensure a perfect knee and elbow pad fit, measure circumference of extended knee and elbow and match to the sizes listed below:</strong><br><br><span><strong>XS </strong>     Knee - 11-13 in Elbow - 6-8 in</span><br><span><strong>S/M   </strong> Knee - 13-15 in Elbow - 8-10 in</span><br><span><strong>L/XL   </strong>Knee - 15-17 in Elbow - 10-12 in</span><br><br><span><strong>PRO TIP:</strong> If your measurements are in-between the sizes shown or you’re simply in doubt, we strongly recommend sizing up to the larger size. We have found over the years that customers do better when they choose the larger size.</span></p>\n<p> </p>\n<p> </p>\n<p><iframe title=\"187 Killer Pads - Knee Pad Fitting Instructional Video\" src=\"https://www.youtube.com/embed/wq9epyj3hoA\" height=\"980\" width=\"1782\" allowfullscreen=\"\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" frameborder=\"0\"></iframe> </p>",
+      "published_at": "2020-11-08T05:13:18+11:00",
+      "created_at": "2017-10-20T11:58:24+11:00",
+      "updated_at": "2026-04-27T15:31:20+10:00",
+      "vendor": "187 Killer Pads",
+      "product_type": "Padding Combo",
+      "tags": [
+        "Brand: 187",
+        "ON SALE",
+        "Protective",
+        "Size: Adult"
+      ],
+      "variants": [
+        {
+          "id": 3310070202398,
+          "title": "XSMALL",
+          "option1": "XSMALL",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPXS110",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 899647406110,
+            "product_id": 228023402526,
+            "position": 1,
+            "created_at": "2017-10-20T14:23:44+11:00",
+            "updated_at": "2017-10-20T14:23:44+11:00",
+            "alt": null,
+            "width": 666,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/CPSM110.jpg?v=1508469824",
+            "variant_ids": [
+              3310070202398,
+              3310070300702
+            ]
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 0,
+          "compare_at_price": "69.95",
+          "position": 1,
+          "product_id": 228023402526,
+          "created_at": "2017-10-20T11:58:24+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        },
+        {
+          "id": 3310070300702,
+          "title": "LARGE/XLARGE",
+          "option1": "LARGE/XLARGE",
+          "option2": null,
+          "option3": null,
+          "sku": "187CPLX110",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 899647406110,
+            "product_id": 228023402526,
+            "position": 1,
+            "created_at": "2017-10-20T14:23:44+11:00",
+            "updated_at": "2017-10-20T14:23:44+11:00",
+            "alt": null,
+            "width": 666,
+            "height": 1000,
+            "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/CPSM110.jpg?v=1508469824",
+            "variant_ids": [
+              3310070202398,
+              3310070300702
+            ]
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 0,
+          "compare_at_price": "69.95",
+          "position": 2,
+          "product_id": 228023402526,
+          "created_at": "2017-10-20T11:58:24+11:00",
+          "updated_at": "2026-04-27T15:31:20+10:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 899647406110,
+          "created_at": "2017-10-20T14:23:44+11:00",
+          "position": 1,
+          "updated_at": "2017-10-20T14:23:44+11:00",
+          "product_id": 228023402526,
+          "variant_ids": [
+            3310070202398,
+            3310070300702
+          ],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/CPSM110.jpg?v=1508469824",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "id": 40018519425316,
+          "created_at": "2022-12-05T16:23:37+11:00",
+          "position": 2,
+          "updated_at": "2022-12-05T16:23:47+11:00",
+          "product_id": 228023402526,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Camo-04-Lifestyle_1024x1024_88e9095b-08b3-4654-9c59-9b86180c6aa3.webp?v=1670217827",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40018518049060,
+          "created_at": "2022-12-05T16:23:15+11:00",
+          "position": 3,
+          "updated_at": "2022-12-05T16:23:47+11:00",
+          "product_id": 228023402526,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_6Pack-Black-02-Knee_1024x1024_57a14023-a7c9-4e3c-af4c-db411bab76fb.webp?v=1670217827",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40018518769956,
+          "created_at": "2022-12-05T16:23:25+11:00",
+          "position": 4,
+          "updated_at": "2022-12-05T16:23:47+11:00",
+          "product_id": 228023402526,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_6Pack-Black-03-Elbow_1024x1024_482a0ee5-9b3c-4ebe-a9a3-850dda829b63.webp?v=1670217827",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 40018520342820,
+          "created_at": "2022-12-05T16:23:45+11:00",
+          "position": 5,
+          "updated_at": "2022-12-05T16:23:46+11:00",
+          "product_id": 228023402526,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/2202/4957/products/187KillerPads-Carousel-Product-Images_ComboPack-Black-07-Sizing_1024x1024_c8069260-019c-43db-8abf-69f0e52b8aa9.webp?v=1670217826",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XSMALL",
+            "LARGE/XLARGE"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+name: stocksync
+
+# Two ways this workflow fires:
+#   1. schedule: every hour at :00 UTC. The "gate" job checks repo variables
+#      SYNC_ENABLED and SYNC_HOUR_UTC and decides whether to actually run.
+#      Defaults to disabled — until you set SYNC_ENABLED=true in
+#      Settings → Secrets and variables → Actions → Variables, NOTHING happens.
+#   2. workflow_dispatch: manual run from the Actions tab. Bypasses the schedule
+#      gate. Defaults to dry-run for safety; flip dry_run=false for the real thing.
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (no Shopify writes)'
+        type: boolean
+        required: true
+        default: true
+      store:
+        description: 'Which store(s) to sync'
+        type: choice
+        required: true
+        default: all
+        options: [all, store1, store2]
+
+# Prevent two runs racing each other (e.g. cron firing while a manual run
+# is mid-flight). Manual runs queue behind the in-progress one.
+concurrency:
+  group: stocksync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+      reason: ${{ steps.check.outputs.reason }}
+    steps:
+      - id: check
+        env:
+          ENABLED: ${{ vars.SYNC_ENABLED }}
+          HOUR: ${{ vars.SYNC_HOUR_UTC }}
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            echo "reason=manual" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [[ "$ENABLED" != "true" ]]; then
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            echo "reason=SYNC_ENABLED is not 'true' (set it in Settings → Variables to enable)" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          NOW_HOUR="$(date -u +%-H)"
+          if [[ "$NOW_HOUR" != "$HOUR" ]]; then
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            echo "reason=current UTC hour $NOW_HOUR != configured SYNC_HOUR_UTC=$HOUR" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "should_run=true" >> "$GITHUB_OUTPUT"
+          echo "reason=scheduled tick matches SYNC_HOUR_UTC=$HOUR" >> "$GITHUB_OUTPUT"
+      - name: Log gate decision
+        run: |
+          echo "should_run = ${{ steps.check.outputs.should_run }}"
+          echo "reason     = ${{ steps.check.outputs.reason }}"
+
+  sync:
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # Restore last run's SQLite DB so sku_map / sync history survive across runs.
+      # `restore-keys` falls back to the most recent stocksync-db-* if today's key
+      # is fresh. Eviction (after ~7 days idle) is fine — losing the cache just
+      # makes the next run slow as it re-queries Shopify by SKU for each variant.
+      - name: Restore DB cache
+        uses: actions/cache@v4
+        with:
+          path: stocksync.db
+          key: stocksync-db-${{ github.run_id }}
+          restore-keys: |
+            stocksync-db-
+
+      - name: Install package
+        run: pip install -e ".[turso]"
+
+      - name: Run sync
+        env:
+          DB_PATH: stocksync.db
+          SOURCE_URL: ${{ vars.SOURCE_URL || 'https://go-4-sports-distribution-australia.myshopify.com/collections/all/products.json' }}
+          SHOPIFY_API_VERSION: ${{ vars.SHOPIFY_API_VERSION || '2025-01' }}
+
+          # Turso (cloud SQLite). When set, db.py opens an embedded replica
+          # and `sync_to_turso(conn)` pushes writes to the cloud at run end.
+          # When unset, the workflow falls back to ephemeral local SQLite —
+          # state survives only via the actions/cache step above.
+          TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
+          TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
+
+          STORE1_NAME: store1
+          STORE1_DOMAIN: ${{ secrets.STORE1_DOMAIN }}
+          STORE1_TOKEN: ${{ secrets.STORE1_TOKEN }}
+          STORE1_LOCATION_ID: ${{ secrets.STORE1_LOCATION_ID }}
+
+          STORE2_NAME: store2
+          STORE2_DOMAIN: ${{ secrets.STORE2_DOMAIN }}
+          STORE2_TOKEN: ${{ secrets.STORE2_TOKEN }}
+          STORE2_LOCATION_ID: ${{ secrets.STORE2_LOCATION_ID }}
+
+          # workflow_dispatch sends real input values; schedule sends none, so
+          # we fall back to non-dry-run + all stores for the cron path.
+          DRY_RUN: ${{ inputs.dry_run == true && 'true' || 'false' }}
+        run: |
+          STORE_ARG="${{ inputs.store || 'all' }}"
+          python -m stocksync sync --store "$STORE_ARG" --trigger cron
+
+      # Upload the DB as an artifact so we can download and inspect it locally
+      # while the dashboard doesn't exist yet. Retention 14 days.
+      - name: Upload DB artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stocksync-db-${{ github.run_id }}
+          path: stocksync.db
+          retention-days: 14
+          if-no-files-found: warn

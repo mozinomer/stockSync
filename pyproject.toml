@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stocksync"
+version = "0.1.0"
+description = "Sync Go 4 Sports Distribution AU catalog to two Shopify destination stores."
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+turso = [
+    "libsql-experimental>=0.0.40",
+]
+
+[project.scripts]
+stocksync = "stocksync.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["stocksync*"]
+exclude = ["tests*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
