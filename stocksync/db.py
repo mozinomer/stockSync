@@ -236,14 +236,25 @@ def _migrate(conn: Any) -> None:
 
     SQLite's ``CREATE TABLE IF NOT EXISTS`` won't add new columns to tables
     that already exist, so any column added after v0.1 needs an explicit
-    ``ALTER TABLE … ADD COLUMN`` here. The presence check uses
-    ``PRAGMA table_info`` so re-running is a no-op.
+    ``ALTER TABLE … ADD COLUMN`` here. We just try the ALTER and ignore the
+    "duplicate column" error if it's already there — more portable than
+    ``PRAGMA table_info`` (which returns a different shape on libsql/Turso).
     """
-    cols = {row[1] for row in conn.execute("PRAGMA table_info(stores)").fetchall()}
-    if "update_images" not in cols:
-        conn.execute(
-            "ALTER TABLE stores ADD COLUMN update_images INTEGER NOT NULL DEFAULT 1"
-        )
+    _add_column_if_missing(
+        conn, "stores", "update_images",
+        "INTEGER NOT NULL DEFAULT 1",
+    )
+
+
+def _add_column_if_missing(conn: Any, table: str, column: str, decl: str) -> None:
+    try:
+        conn.execute(f"ALTER TABLE {table} ADD COLUMN {column} {decl}")
+    except Exception as e:
+        msg = str(e).lower()
+        # SQLite says "duplicate column name", libsql echoes the same.
+        if "duplicate column" in msg or "already exists" in msg:
+            return
+        raise
 
 
 def sync_to_turso(conn: Any) -> None:
